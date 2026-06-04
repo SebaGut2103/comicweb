@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Bangers', cursive;
+  --color-background: #0a0a0a;
+  --color-foreground: #fafafa;
+  --color-card: #141414;
+  --color-primary: #ef4444;
+  --color-secondary: #facc15;
+  --color-accent: #3b82f6;
+  --color-muted: #262626;
+  --color-muted-foreground: #a3a3a3;
+  --color-border: #404040;
+  --color-comic-red: #ef4444;
+  --color-comic-yellow: #facc15;
+  --color-comic-blue: #3b82f6;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+.comic-shadow {
+  text-shadow: 3px 3px 0px #000;
+}
+
+.halftone {
+  background-image: radial-gradient(circle, currentColor 1px, transparent 1px);
+  background-size: 4px 4px;
+}
+
+.diagonal-stripes {
+  background: repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(255, 255, 255, 0.06) 10px, rgba(255, 255, 255, 0.06) 20px);
+}
+
+.button-comic {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 1rem;
+  border: 4px solid #000;
+  background-color: var(--color-primary);
+  padding: 0.75rem 1.5rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-foreground);
+  box-shadow: 6px 6px 0px 0px rgba(0, 0, 0, 1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.button-comic:hover {
+  transform: translate(0.25rem, 0.25rem);
+  box-shadow: 2px 2px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.bg-card {
+  background-color: var(--color-card);
+}
+
+.bg-primary {
+  background-color: var(--color-primary);
+}
+
+.bg-secondary {
+  background-color: var(--color-secondary);
+}
+
+.bg-accent {
+  background-color: var(--color-accent);
+}
+
+.text-primary {
+  color: var(--color-primary);
+}
+
+.text-secondary {
+  color: var(--color-secondary);
+}
+
+.text-accent {
+  color: var(--color-accent);
+}
+
+.border-primary {
+  border-color: var(--color-primary);
+}
+
+.shadow-comic {
+  box-shadow: 6px 6px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.badge-comic {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 0.75rem;
+  border: 4px solid #000;
+  background-color: var(--color-secondary);
+  padding: 0.5rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-foreground);
+}
+
+.product-badge {
+  position: absolute;
+  left: 1rem;
+  top: 1rem;
+  z-index: 10;
+  border-radius: 0.85rem;
+  border: 4px solid #000;
+  background-color: var(--color-primary);
+  padding: 0.5rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-foreground);
+}
+
+.product-card {
+  overflow: hidden;
+  border-radius: 2rem;
+  border: 4px solid #000;
+  background-color: var(--color-card);
+  box-shadow: 6px 6px 0px 0px rgba(0, 0, 0, 1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translate(-0.25rem, -0.25rem);
+  box-shadow: 2px 2px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.bg-comic-red {
+  background-color: var(--color-comic-red);
+}
+
+.bg-comic-yellow {
+  background-color: var(--color-comic-yellow);
+}
+
+.bg-comic-blue {
+  background-color: var(--color-comic-blue);
+}
+
+.text-background {
+  color: var(--color-background);
+}
+
+.text-muted-foreground {
+  color: var(--color-muted-foreground);
+}
